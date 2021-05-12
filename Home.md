@@ -9,5 +9,5 @@
    - BidmadSDK 1.11.0 Update Guide ([KOR](https://github.com/bidmad/Bidmad-Android/wiki/BidmadSDK-1.11.0-Update-Guide%5BKOR%5D) | [ENG](https://github.com/bidmad/Bidmad-Android/wiki/BidmadSDK-1.11.0-Update-Guide%5BENG%5D))
    - BidmadSDK 1.12.0 Update Guide ([KOR](https://github.com/bidmad/Bidmad-Android/wiki/BidmadSDK-1.12.0-Update-Guide%5BKOR%5D) | [ENG](https://github.com/bidmad/Bidmad-Android/wiki/BidmadSDK-1.12.0-Update-Guide%5BENG%5D))
 3. Issue
-   - VungleSDK issue([KOR](https://github.com/bidmad/Bidmad-Android/wiki/%5BNotice%5D-BidmadSDK-change-by-VungleSDK-update%5BKOR%5D) | [ENG](https://github.com/bidmad/Bidmad-Android/wiki/%5BNotice%5D-BidmadSDK-change-by-VungleSDK-update%5BENG%5D))
+   - VungleSDK issue([KOR](https://github.com/bidmad/Bidmad-Android/wiki/%5BNotice%5D-BidmadSDK-change-by-VungleSDK-update%5BKOR%5D) | [ENG](https://github.com/bidmad/Bidmad-Android/wiki/%5BNotice%5D-BidmadSDK-change-due-to-VungleSDK-Update%5BENG%5D))
    - Migrating to AndroidX Support Library([KOR](https://github.com/bidmad/Bidmad-Android/wiki/AndroidX-Support-Library-%EB%A7%88%EC%9D%B4%EA%B7%B8%EB%A0%88%EC%9D%B4%EC%85%98) | [ENG](https://github.com/bidmad/Bidmad-Android/wiki/Migrating-to-AndroidX-Support-Library))
