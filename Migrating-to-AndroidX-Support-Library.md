@@ -1,4 +1,4 @@
-## AndroidX Support Library migration request
+## Migrating to AndroidX Support Library
 -------
 Version 1.10.6 has been released to support Android 11.<br> 
 Since 1.10.6 is only available in AndroidX, customers who are using Android Support Library (API 28 or less) in the current project should follow the guide below. Please proceed with the migration to the AndroidX Support Library.
