@@ -7,7 +7,7 @@ OBH is a Helper library for using Admob OpenBidding, so please follow the steps 
 (OBH is only support to Banner / Interstitial / Reward)<br>
 
 ### 1. Minimum required BidmadSDK version
-- 1.13.1 or higher
+- BidmadSDK 1.13.1 or higher
 
 ### 2. OBH library declaration
 ```java
