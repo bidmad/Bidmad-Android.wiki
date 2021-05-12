@@ -24,10 +24,3 @@
    ```
        implementation 'com.adop.sdk:bidmad-androidx:1.10.6'  //Androidx 사용자
    ```
-
-----
-
-### **_Unity Project_**
-
-1. CaulySDK 업데이트(CaulySDK.aar은 [패키지에서 다운로드](https://drive.google.com/file/d/1SAUAhl3AQeWAN0BQD8WCy4sjgMjhv31f/view))
-   Plugins > Android > CaulySDK-3.5.09를 CaulySDK-3.5.11로 교체
