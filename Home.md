@@ -1,4 +1,5 @@
 1. SDK Guide
+   - Get Started([KOR](https://github.com/bidmad/Bidmad-Android/blob/master/README.md)|[ENG](https://github.com/bidmad/Bidmad-Android/blob/master/README-EN.md))
    - Android GDPR Guide([KOR](https://github.com/bidmad/Bidmad-Android/wiki/Android-GDPR-Guide-%5BKOR%5D)|[ENG](https://github.com/bidmad/Bidmad-Android/wiki/Android-GDPR-Guide-%5BENG%5D))
 2. SDK Update Guide
    - BidmadSDK Update 1.8.x to 1.9.2 ([KOR](https://github.com/bidmad/Bidmad-Android/wiki/1.8.x----1.9.2-Update-Guide%5BKOR%5D) | [ENG](https://github.com/bidmad/Bidmad-Android/wiki/1.8.x----1.9.2-Update-Guide%5BENG%5D))
