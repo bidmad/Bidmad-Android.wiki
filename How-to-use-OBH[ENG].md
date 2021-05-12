@@ -33,7 +33,7 @@ import ad.helper.openbidding.reward.BaseReward; // OBH Reward Class Package Path
 ```
 
 ### 4. How to call an ad
-OBH's ad calling method is the same as BidmadSDK, so refer to [here]() for how to use each Ad Type.
+OBH's ad calling method is the same as BidmadSDK, so refer to [here](https://github.com/bidmad/Bidmad-Android/blob/master/README-EN.md) for how to use each Ad Type.
 
 ### 5. Limited use interface
 
