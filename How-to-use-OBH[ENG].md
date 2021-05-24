@@ -11,7 +11,7 @@ OBH is a Helper library for using Admob OpenBidding, so please follow the steps 
 
 ### 2. OBH library declaration
 ```java
-    implementation "ad.helper.openbidding:admob-obh:1.2.0"
+    implementation "ad.helper.openbidding:admob-obh:1.2.1"
 ```
 
 ### 3. Import of OBH Class
