@@ -12,9 +12,9 @@ To resolve the issue, please follow the guide below to **Update the SDK or keep 
 
 ### **_Remove MobonSDK Dependency from your current version_**
 
-exclude dependency from BidmadSDK in app's dependencies
+1. Exclude dependency from BidmadSDK in app's dependencies
 
-1. When using bidmad-androidx version less than 1.14.0
+- When using bidmad-androidx version less than 1.14.0
 ```
     implementation ('com.adop.sdk:bidmad-androidx:1.xx.x'){
        exclude group: "com.mobon.sdk", module: "com.mobon.sdk"
@@ -23,12 +23,14 @@ exclude dependency from BidmadSDK in app's dependencies
 
    
 
-2. When using bidmad-androidx version 1.14.0
+- When using bidmad-androidx version 1.14.0
 ```
     implementation ('com.adop.sdk:bidmad-androidx:1.14.0'){
        exclude group: "io.github.mobon", module: "mobonSDK"
     }
 ```
+
+2. Check if [com.mobon.sdk:com.mobon.sdk] or [io.github.mobon:mobonSDK] is properly removed from External Libraries in the Proejct window of Android Studio.
 
 ----
 
