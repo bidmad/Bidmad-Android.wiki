@@ -12,9 +12,9 @@ BidmadSDK는 1.14.0 이하의 버전에서 io.github.mobon:mobonSDK 1.0.0.18 이
 
 ### **_현재 사용하는 버전에서 MobonSDK Dependency 제거_**
 
-build.gradle : app의 dependencies에서 BidmadSDK에서 dependency exclude
+1. build.gradle : app의 dependencies에서 BidmadSDK에서 dependency exclude
 
-1. bidmad-androidx 1.14.0 미만의 버전을 사용 시
+- bidmad-androidx 1.14.0 미만의 버전을 사용 시
 ```
     implementation ('com.adop.sdk:bidmad-androidx:1.xx.x'){
        exclude group: "com.mobon.sdk", module: "com.mobon.sdk"
@@ -23,12 +23,14 @@ build.gradle : app의 dependencies에서 BidmadSDK에서 dependency exclude
 
    
 
-2. bidmad-androidx 1.14.0 버전 사용 시
+- bidmad-androidx 1.14.0 버전 사용 시
 ```
     implementation ('com.adop.sdk:bidmad-androidx:1.14.0'){
        exclude group: "io.github.mobon", module: "mobonSDK"
     }
 ```
+
+2. Android Studio의 Proejct창에서 External Libraries에서 [com.mobon.sdk:com.mobon.sdk] 또는 [io.github.mobon:mobonSDK]가 정상적으로 제거 되었는지 확인.
 
 ----
 
@@ -36,7 +38,8 @@ build.gradle : app의 dependencies에서 BidmadSDK에서 dependency exclude
 
 [가이드](https://github.com/bidmad/Bidmad-Android/wiki/BidmadSDK-1.14.1-Update-Guide%5BKOR%5D)를 따라 버전 업데이트를 부탁 드립니다.
 
-
-
-
+![ㅇㅇㅇ](https://drive.google.com/uc?id=1BV9PI7tauffzg_4Nivz7VojJ2CsKqI2z)
+https://drive.google.com/open?id=1WnNM42a81mTEDyQFlFVyhwoWWZP_JoCx
+https://drive.google.com/uc?id=1WnNM42a81mTEDyQFlFVyhwoWWZP_JoCx
+https://drive.google.com/uc?id=1BV9PI7tauffzg_4Nivz7VojJ2CsKqI2z
 
