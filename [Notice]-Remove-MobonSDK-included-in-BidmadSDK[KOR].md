@@ -38,8 +38,3 @@ BidmadSDK는 1.14.0 이하의 버전에서 io.github.mobon:mobonSDK 1.0.0.18 이
 
 [가이드](https://github.com/bidmad/Bidmad-Android/wiki/BidmadSDK-1.14.1-Update-Guide%5BKOR%5D)를 따라 버전 업데이트를 부탁 드립니다.
 
-![ㅇㅇㅇ](https://drive.google.com/uc?id=1BV9PI7tauffzg_4Nivz7VojJ2CsKqI2z)
-https://drive.google.com/open?id=1WnNM42a81mTEDyQFlFVyhwoWWZP_JoCx
-https://drive.google.com/uc?id=1WnNM42a81mTEDyQFlFVyhwoWWZP_JoCx
-https://drive.google.com/uc?id=1BV9PI7tauffzg_4Nivz7VojJ2CsKqI2z
-
