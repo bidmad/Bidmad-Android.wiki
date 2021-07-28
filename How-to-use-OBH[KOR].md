@@ -8,11 +8,11 @@ OBH는 Admob OpenBidding을 사용하기 위한 Helper 라이브러리로 사용
 
 ### 2. OBH 라이브러리 선언
 ```java
-    implementation "ad.helper.openbidding:admob-obh:1.2.1"
+    implementation "ad.helper.openbidding:admob-obh:1.3.0"
 ```
 
 ### 3. OBH Class 가져오기
-OBH는 BidmadSDK에서 사용하는 Banner / Interstitial / Reward와 동일한 Class 이름을 사용합니다.
+OBH는 BidmadSDK에서 사용하는 Banner / Interstitial / Reward / RewardInterstitial / AppOpen과 동일한 Class 이름을 사용합니다.
 따라서, 이미 BidmadSDK를 사용하여 기능을 구현한 상태라면, Import된 BidmadSDK의 Class Package 경로를 OBH의 Class Package 경로로 수정하는 것으로 작업을 완료할 수 있습니다.
 
 OBH와 동시에 BidmadSDK를 적용하는 경우라면, Class Import 시 OBH Class Package 경로를 선언했음을 확인 바랍니다.
@@ -27,6 +27,14 @@ import ad.helper.openbidding.interstitial.BaseInterstitial; // OBH Interstitial 
 
 import com.adop.sdk.reward.BaseReward; // BidmadSDK Reward Class Package Path
 import ad.helper.openbidding.reward.BaseReward; // OBH Reward Class Package Path
+
+import com.adop.sdk.rewardinterstitial.BaseRewardInterstitial; // BidmadSDK RewardInterstitial Class Package Path
+import ad.helper.openbidding.rewardinterstitial.BaseRewardInterstitial; // BidmadSDK RewardInterstitial Class Package Path
+
+import com.adop.sdk.appopen.BaseAppOpen; // BidmadSDK AppOpen Class Package Path
+import ad.helper.openbidding.appopen.BaseAppOpen; // BidmadSDK AppOpen Class Package Path
+import com.adop.sdk.appopen.BaseAppOpenManager; // BidmadSDK AppOpenManager Class Package Path
+import ad.helper.openbidding.appopen.BaseAppOpenManager; // BidmadSDK AppOpenManager Class Package Path
 ```
 
 ### 4. 광고 호출 방법
