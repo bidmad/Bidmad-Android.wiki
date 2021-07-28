@@ -14,6 +14,7 @@
 1. Build.gradle : App Level 파일 내 allprojects > repositories 태그에 아래 코드 추가<br>
    
    ```
+        mavenCentral()
         maven { url 'http://devrepo.kakao.com:8088/nexus/content/groups/public/' } //Adift
         maven {
             url "s3://repo.cauly.net/releases"
