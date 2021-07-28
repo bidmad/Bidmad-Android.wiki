@@ -30,6 +30,6 @@
    1) build.gradle : app의 dependencies에서 bidmadSDK 버전을 1.14.1으로 변경
 
    ```
-       implementation 'com.adop.sdk:bidmad-androidx:1.12.0'  //Androidx 사용자
+       implementation 'com.adop.sdk:bidmad-androidx:1.14.1'  //Androidx 사용자
    ```
 
