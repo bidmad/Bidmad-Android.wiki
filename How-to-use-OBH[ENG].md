@@ -11,7 +11,7 @@ OBH is a Helper library for using Admob OpenBidding, so please follow the steps 
 
 ### 2. OBH library declaration
 ```java
-    implementation "ad.helper.openbidding:admob-obh:1.2.1"
+    implementation "ad.helper.openbidding:admob-obh:1.3.1"
 ```
 
 ### 3. Import of OBH Class
@@ -30,6 +30,10 @@ import ad.helper.openbidding.interstitial.BaseInterstitial; // OBH Interstitial 
 
 import com.adop.sdk.reward.BaseReward; // BidmadSDK Reward Class Package Path
 import ad.helper.openbidding.reward.BaseReward; // OBH Reward Class Package Path
+import com.adop.sdk.appopen.BaseAppOpen; // BidmadSDK AppOpen Class Package Path
+import ad.helper.openbidding.appopen.BaseAppOpen; // BidmadSDK AppOpen Class Package Path
+import com.adop.sdk.appopen.BaseAppOpenManager; // BidmadSDK AppOpenManager Class Package Path
+import ad.helper.openbidding.appopen.BaseAppOpenManager; // BidmadSDK AppOpenManager Class Package Path
 ```
 
 ### 4. How to call an ad
