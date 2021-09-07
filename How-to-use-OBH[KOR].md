@@ -1,7 +1,7 @@
 # OBH 적용 가이드
 
 OBH는 Admob OpenBidding을 사용하기 위한 Helper 라이브러리로 사용을 위해 아래 단계에 따라 적용 바랍니다.<br>
-(OBH는 Banner / Interstitial / Reward에만 적용 가능합니다)<br>
+(OBH는 Banner / Interstitial / Reward / RewardInterstitial / AppOpen에만 적용 가능합니다)<br>
 
 ### 1. 최소 필요 BidmadSDK 버전
 - BidmadSDK 1.14.2 이상
@@ -45,6 +45,7 @@ OBH의 광고 호출 방법은 BidmadSDK와 동일하므로 각 Ad Type별 사�
 OBH 사용 시 BidmadSDK에서 지원되던 일부 Interface가 지원되지 않습니다.
 
 *미지원 Interface 목록
+
 Class|Method
 ---|---
 BaseAdView|setHouseImg(int)
