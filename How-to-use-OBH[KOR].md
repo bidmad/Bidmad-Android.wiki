@@ -8,7 +8,7 @@ OBH는 Admob OpenBidding을 사용하기 위한 Helper 라이브러리로 사용
 
 ### 2. OBH 라이브러리 선언
 ```java
-    implementation "ad.helper.openbidding:admob-obh:1.3.0"
+    implementation "ad.helper.openbidding:admob-obh:1.3.1"
 ```
 
 ### 3. OBH Class 가져오기
