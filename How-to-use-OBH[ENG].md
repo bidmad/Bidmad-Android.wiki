@@ -7,7 +7,7 @@ OBH is a Helper library for using Admob OpenBidding, so please follow the steps 
 (OBH is only support to Banner / Interstitial / Reward)<br>
 
 ### 1. Minimum required BidmadSDK version
-- BidmadSDK 1.13.1 or higher
+- BidmadSDK 1.14.2 or higher
 
 ### 2. OBH library declaration
 ```java
@@ -15,7 +15,7 @@ OBH is a Helper library for using Admob OpenBidding, so please follow the steps 
 ```
 
 ### 3. Import of OBH Class
-OBH uses the same class name as Banner / Interstitial / Reward used in BidmadSDK.
+OBH uses the same class name as Banner / Interstitial / Reward / RewardInterstitial / AppOpen used in BidmadSDK.
 Therefore, if you have already implemented the function using BidmadSDK, you can complete the work by modifying the class package path of the imported BidmadSDK to the class package path of OBH.
 
 In the case of applying BidmadSDK at the same time as OBH, please check that the OBH Class Package path has been declared when importing the class.
@@ -30,6 +30,10 @@ import ad.helper.openbidding.interstitial.BaseInterstitial; // OBH Interstitial 
 
 import com.adop.sdk.reward.BaseReward; // BidmadSDK Reward Class Package Path
 import ad.helper.openbidding.reward.BaseReward; // OBH Reward Class Package Path
+
+import com.adop.sdk.rewardinterstitial.BaseRewardInterstitial; // BidmadSDK RewardInterstitial Class Package Path
+import ad.helper.openbidding.rewardinterstitial.BaseRewardInterstitial; // BidmadSDK RewardInterstitial Class Package Path
+
 import com.adop.sdk.appopen.BaseAppOpen; // BidmadSDK AppOpen Class Package Path
 import ad.helper.openbidding.appopen.BaseAppOpen; // BidmadSDK AppOpen Class Package Path
 import com.adop.sdk.appopen.BaseAppOpenManager; // BidmadSDK AppOpenManager Class Package Path
