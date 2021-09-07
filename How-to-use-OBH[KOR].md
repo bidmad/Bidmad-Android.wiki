@@ -4,7 +4,7 @@ OBH는 Admob OpenBidding을 사용하기 위한 Helper 라이브러리로 사용
 (OBH는 Banner / Interstitial / Reward에만 적용 가능합니다)<br>
 
 ### 1. 최소 필요 BidmadSDK 버전
-- BidmadSDK 1.13.1 이상
+- BidmadSDK 1.14.2 이상
 
 ### 2. OBH 라이브러리 선언
 ```java
