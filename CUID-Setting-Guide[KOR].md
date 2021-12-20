@@ -22,11 +22,18 @@ setCUID는 각 광고 타입별 Class에서 제공됩니다. 자세한 것은 [R
 - 예시
 
 ```java
-    BidmadRewardAd mReward = new BidmadRewardAd(this,"YOUR ZONE ID");
+  RewardInterface* ri = new RewardInterface(reward);
 
-    ...
+  unsigned char digest[SHA256_DIGEST_LENGTH];
+  char string[] = "CUIDTEXT";
 
-    mReward.setCUID(SHA256.encrypt("CUIDTEXT"));
+  SHA256((unsigned char*)&string, strlen(string), (unsigned char*)&digest);
 
-    mReward.load();
+  char mdString[SHA256_DIGEST_LENGTH*2+1];
+
+  for(int i = 0; i < SHA256_DIGEST_LENGTH; i++) {
+    sprintf(&mdString[i * 2], "%02x", (unsigned int) digest[i]);
+  }
+
+  ri->setCUID(mdString);
 ```
