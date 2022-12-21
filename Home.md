@@ -12,6 +12,7 @@
    - BidmadSDK 1.12.0 Update Guide ([KOR](https://github.com/bidmad/Bidmad-Android/wiki/BidmadSDK-1.12.0-Update-Guide%5BKOR%5D) | [ENG](https://github.com/bidmad/Bidmad-Android/wiki/BidmadSDK-1.12.0-Update-Guide%5BENG%5D))
    - BidmadSDK 1.14.1 Update Guide ([KOR](https://github.com/bidmad/Bidmad-Android/wiki/BidmadSDK-1.14.1-Update-Guide%5BKOR%5D) | [ENG](https://github.com/bidmad/Bidmad-Android/wiki/BidmadSDK-1.14.1-Update-Guide%5BENG%5D))
    - BidmadSDK 2.0.0.0 API Migration Guide ([KOR](https://github.com/bidmad/Bidmad-Android/wiki/v2.0.0.0-API-Migration-Guide%5BKOR%5D) | [ENG](https://github.com/bidmad/Bidmad-Android/wiki/v2.0.0.0-API-Migration-Guide%5BENG%5D))
+   - BidmadSDK 3.0.0 API Migration Guide ([KOR](https://github.com/bidmad/Bidmad-Android/wiki/BidmadSDK-3.0.0-API-Migration-Guide) | [ENG](https://github.com/bidmad/Bidmad-Android/wiki/BidmadSDK-3.0.0-API-Migration-Guide-(ENG)))
 
 * Issue
    - VungleSDK issue([KOR](https://github.com/bidmad/Bidmad-Android/wiki/%5BNotice%5D-BidmadSDK-change-by-VungleSDK-update%5BKOR%5D) | [ENG](https://github.com/bidmad/Bidmad-Android/wiki/%5BNotice%5D-BidmadSDK-change-due-to-VungleSDK-Update%5BENG%5D))
