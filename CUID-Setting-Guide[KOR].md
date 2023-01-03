@@ -19,14 +19,27 @@ CUID는 앱 보유사에 의해 설정된 고유한 사용자 식별자를 말�
 CUID를 load 함수를 호출하기 전에 구성하여 setCUID 함수를 통해 설정하세요.<br>
 setCUID는 각 광고 타입별 Class에서 제공됩니다. 자세한 것은 [Reference](https://github.com/bidmad/Bidmad-Android#3-Class-Reference)를 확인 하세요.
 
-- 예시
-
+- 예시 (2.X.X Ver )
 ```java
     BidmadRewardAd mReward = new BidmadRewardAd(this,"YOUR ZONE ID");
 
     ...
 
     mReward.setCUID(SHA256.encrypt("CUIDTEXT"));
+
+    mReward.load();
+```
+
+- 예시 (3.X.X Ver ) <br>
+	BidmadCommon.setUseServerSideCallback(boolean)을 사용하면, Cuid 값을 서버 측 콜백의 사용자 식별 값으로 사용할 수 있습니다.
+```java
+    BidmadRewardAd mReward = new BidmadRewardAd(this,"YOUR ZONE ID");
+
+    ...
+	
+    AdOption adOpt = AdOption.getInstance();  
+    // adOpt.setUseServerSideCallback(true); (Optional)
+    adOpt.setCuid(SHA256.encrypt("CUIDTEXT"));
 
     mReward.load();
 ```
