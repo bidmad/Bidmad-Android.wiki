@@ -32,7 +32,7 @@ setCUID is provided in each ad type class. For details, check [Reference](https:
 ```
 
 
-- Example 2 (3.X.X Ver ) 
+- Example 2 (3.X.X Ver ) <br>
 	You can use Cuid value as User identifier in the server-side callback.
 ```java
     BidmadRewardAd mReward = new BidmadRewardAd(this,"YOUR ZONE ID");
