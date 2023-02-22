@@ -349,7 +349,7 @@ Bidmad외 다른 SDK를 사용하거나 Bidmad에서 지원하는 네트워크�
   </tbody>
 </table>
 
-## 데이터 취급 및 처리
+## 데이터 취급 및 처리 섹션
 <table>
   <thead>
     <tr style="background-color: #A6A6A6;">
