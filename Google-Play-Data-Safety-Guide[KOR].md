@@ -1,6 +1,6 @@
 # Google Play Data Safety
 Google Play에서 데이터 보안 섹션 작성 시 아래 표를 참고하여 작성 부탁드립니다.<br>
-Bidmad외 다른 SDK를 사용하거나 Bidmad에서 지원하는 네트워크중 일부만 사용하 않는 경우 최종 답변이 다를 수 있습니다.
+Bidmad외 다른 SDK를 사용하거나 Bidmad에서 지원하는 네트워크중 일부를 사용하지 않는 경우 최종 답변이 다를 수 있습니다.
 -------
 ## 데이터 수집 및 보안 섹션
 <table>
