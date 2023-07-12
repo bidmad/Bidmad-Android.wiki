@@ -12,7 +12,7 @@ Before receiving the callback as shown below, you can check the status of ad blo
 ```java
 AdFreeInformation adFreeInformation = AdFreeInformation.getInstance();
 if(adFreeInformation.getAdFreeStatus()){
-    //ad block status
+    // ad block
 
 }else {
     // ad not block
@@ -27,7 +27,7 @@ You need to set up a listener to get a callback when the ad blocking status chan
 adFreeInformation.setOnAdFreeListener(new AdFreeInformation.AdFreeEventListener() {
     @Override
     public void onAdStatus(boolean isFree) {
-        //Receive ad block status isFree.
+        // Receive ad block status isFree.
     }
 }
 ```
