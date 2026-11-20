@@ -16,3 +16,27 @@ adb shell "setprop debug.bidmad.inspect ''"
 
 > [!CAUTION]
 > When you have finished, **be sure to clear the adb property (`debug.bidmad.inspect`)**. While it is set, the inspection runs and a report is sent every time the app is launched on that device. Restarting the device also clears the property.
+
+## Viewing the result
+
+&nbsp;You can view a sent report right away on the Bidmad Inspector report page below.
+
+**https://bidmad.github.io/bidmad-inspector-reports-viewer/**
+
+1. Enter the app domain you use to initialize the SDK (for example, `12345-serving-bidmad.adop.co.kr`).
+2. The app's inspection runs are listed, newest first. Select the run you want to check.
+3. Review the result on the detail screen.
+    - **검토할 항목 (Items to review)**: only the items marked Not found, Error, Not included, Warning or Skipped. If the section is empty, every item was found under its original name.
+    - **점검 목록 (Inspection lists)**: every inspected item, grouped by SDK module and library. You can filter by status or search by class or module name.
+
+> [!NOTE]
+> The report page is in Korean. The table below lists each status label as it appears on the page.
+
+| Status | Meaning |
+|---|---|
+| 확인됨 (Found) | Found under its original name after obfuscation |
+| 찾을 수 없음 (Not found) | The class, member, service file or native library could not be found under its original name (missing or renamed) |
+| 오류 (Error) | The name was found, but an exception occurred while initializing the class |
+| 미포함 (Not included) | None of the items in that list were found under their original names (not integrated, or integrated but renamed) |
+| 경고 (Warning) | Loaded by a class loader other than the app's default class loader |
+| 건너뜀 (Skipped) | Not supported, or the 10-second inspection time limit was exceeded |
